@@ -141,6 +141,8 @@ Cherry Studio 内置 **60+ 家服务商**，本页提供总览表，找到目标
 
 如果你用的服务不在上面列表里，但提供 **OpenAI 兼容 / Anthropic 兼容 / Gemini 兼容** 任一协议，都可以通过 [自定义服务商](zi-ding-yi-fu-wu-shang.md) 添加。
 
+已在浏览器扩展 All API Hub 中保存了密钥？可以[从 All API Hub 导入自定义服务商](../settings/import-from-all-api-hub.md)。
+
 ## 还是不知道选哪个？
 
 直接走 [**CherryIN**](cherryin-1.md) 或 [**CherryAI**](cherryai/) —— 最适合新手快速上手。需要进阶时再换。

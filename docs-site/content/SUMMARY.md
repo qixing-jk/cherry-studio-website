@@ -127,6 +127,7 @@
       * [文档解析](pre-basic/settings/doc-process.md)
       * [OCR](pre-basic/settings/ocr.md)
       * [本地工具](pre-basic/settings/env-dependencies.md)
+      * [从 All API Hub 导入凭据](pre-basic/settings/import-from-all-api-hub.md)
     * **外观与效率**
       * [外观](pre-basic/settings/display.md)
         * [自定义 CSS](pre-basic/personalization-settings/custom-css.md)

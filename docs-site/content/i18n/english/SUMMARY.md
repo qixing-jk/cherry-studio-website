@@ -116,6 +116,7 @@
       * [Doc Parsing](pre-basic/settings/doc-process.md)
       * [OCR](pre-basic/settings/ocr.md)
       * [Local Tools](pre-basic/settings/env-dependencies.md)
+      * [Import credentials from All API Hub](pre-basic/settings/import-from-all-api-hub.md)
     * **Appearance & Productivity**
       * [Display Settings](pre-basic/settings/display.md)
         * [Custom CSS](pre-basic/personalization-settings/custom-css.md)

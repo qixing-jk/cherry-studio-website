@@ -117,6 +117,8 @@ Fully offline, protects privacy.
 
 If the service you use is not in the list above but supports any of the **OpenAI-compatible / Anthropic-compatible / Gemini-compatible** protocols, you can add it via [Custom Provider](zi-ding-yi-fu-wu-shang.md).
 
+Already saved a key in the All API Hub browser extension? [Import a custom provider from All API Hub](../settings/import-from-all-api-hub.md).
+
 ## Still Not Sure Which to Choose?
 
 Go directly with [**CherryIN**](cherryin-1.md) or [**CherryAI**](cherryai/README.md) — best for beginners to get started quickly. Switch later if you need advanced features.
